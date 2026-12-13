@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d14">
+  <title>Promptly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-view="feed">
+  <div id="app">
+    <header id="top">
+      <a class="brand" href="#/" aria-label="Promptly ana sayfa">promptly</a>
+      <div class="tabs" id="sortTabs" role="tablist">
+        <button role="tab" data-sort="new" class="on">Yeni</button>
+        <button role="tab" data-sort="top">Popüler</button>
+      </div>
+      <button id="muteBtn" class="icon-btn" aria-label="Sesi aç veya kapat"></button>
+    </header>
+
+    <main id="feed" class="feed" aria-label="Video akışı"></main>
+    <section id="page" class="page" hidden></section>
+
+    <nav id="nav" aria-label="Ana menü">
+      <a href="#/" data-nav="feed" id="navFeed"></a>
+      <a href="#/upload" data-nav="upload" id="navUpload" class="nav-plus"></a>
+      <a href="#/me" data-nav="u" id="navMe"></a>
+    </nav>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
